@@ -8,7 +8,7 @@ I'm an electrical engineering student at IIT Delhi. I run the Claude Builder Clu
 
 SDA Market is the market across the road from IIT Delhi. This is a 3D version of it that you can walk around in your browser. I directed the project and checked it against the real place, and Claude wrote the code. It uses three.js, TypeScript and Vite.
 
-**[Walk around the market](https://vedant-sdaworld.pages.dev)**
+**[Walk around the market](https://vedant-sdaworld.pages.dev)** or [see the code](https://github.com/vedantsomwanshi2712-stack/sda-market-3d).
 
 ### Other projects
 
