@@ -1,19 +1,57 @@
 # Vedant Somwanshi
 
-I'm an electrical engineering student at IIT Delhi. I run the Claude Builder Club on campus as a Claude Campus Ambassador, and I like turning ideas into things people can open and try.
+Electrical engineering at IIT Delhi. I build voice AI, agent tooling and 3D for the browser, and I run the Claude Builder Club on campus as a Claude Campus Ambassador.
 
-### SDA World
+## Interview practice coach
+
+[![Kiran, a cartoon interviewer, asks a question while the candidate types an answer](interview-coach.jpg)](https://interview-practice-coach-7k6p.onrender.com)
+
+Spoken interview practice for job seekers with disabilities in India, in 11 languages. My entry for the [Sarvam Year-End Hackathon](https://www.sarvam.ai/year-end-hackathon). It never cuts you off when you pause, and it never grades how you speak.
+
+```mermaid
+flowchart LR
+    B["Saaras<br/>hears it"] --> C["Prism<br/>checks what<br/>is covered"]
+    C --> D{"Python<br/>decides"}
+    D -->|gap| E["Sarvam 105B<br/>asks one<br/>follow-up"]
+    E -->|Prism checks| G["Bulbul<br/>says it"]
+    D -->|covered| G
+```
+
+- **Turn-taking:** silence only marks where one audio clip ends. The turn ends when the person says so, by button or by phrase.
+- **Checked output:** a second model checks each follow-up and each note before anyone sees it. Plain code, not a model, decides what happens next.
+- **Spending limits:** the public demo has a daily cap and a cap for each interview.
+
+`Python` `FastAPI` `JavaScript` `AudioWorklet` `three.js` `Sarvam AI`
+
+**[Try it](https://interview-practice-coach-7k6p.onrender.com)** (the first load can take a minute) · **[Demo video](https://youtu.be/oQncGFR0pic)** · **[Code](https://github.com/vedantsomwanshi2712-stack/sarvam-hackathon)**
+
+## Agent for Physical-Engineering's Last Exam
+
+An entry in progress for [Google's agent harness competition](https://www.kaggle.com/competitions/physical-engineerings-last-exam) on Kaggle. The agent gets an engineering task with its drawings, spreadsheets and building models, and has to hand back finished files. The code is private while the competition is open.
+
+`Python` `LLM agents` `PDF, DXF and IFC files`
+
+## SDA World
 
 [![The entrance to SDA Market in SDA World, with the welcome sign, a parked car and the shops behind it](sda-world.jpg)](https://vedant-sdaworld.pages.dev)
 
-SDA Market is the market across the road from IIT Delhi. This is a 3D version of it that you can walk around in your browser. I directed the project and checked it against the real place, and Claude wrote the code. It uses three.js, TypeScript and Vite.
+SDA Market, the market across the road from IIT Delhi, as a 3D place you can walk around in the browser. There is no game engine.
 
-**[Walk around the market](https://vedant-sdaworld.pages.dev)** or [see the code](https://github.com/vedantsomwanshi2712-stack/sda-market-3d).
+- **Real layout:** building outlines come from OpenStreetMap, and shop positions were measured from photographs and video.
+- **Tested by walking:** a robot walks the route in the automated checks, next to the unit tests.
 
-### Other projects
+`TypeScript` `three.js` `Vite` `Blender Python`
 
-- **[Kineos](https://vedantsomwanshi2712-stack.github.io/kineos/)**: a smart compression shirt for lifting, with muscle and motion sensors. It's in R&D, and the site explains the idea with a 3D model and a simulator. [Code](https://github.com/vedantsomwanshi2712-stack/kineos)
-- **[Claude Builder Club, IIT Delhi](https://iitd.claudebuilders.club)**: the club's website, including projects built by members. [Code](https://github.com/vedantsomwanshi2712-stack/cbc-iitd-website)
-- **[The Drill](https://github.com/vedantsomwanshi2712-stack/exam-generator-claude)**: turns your own lecture notes into a timed exam paper, then marks your answers using the Claude API.
+**[Walk around](https://vedant-sdaworld.pages.dev)** (laptop or desktop) · **[Code](https://github.com/vedantsomwanshi2712-stack/sda-market-3d)**
 
-You can find me on [LinkedIn](https://www.linkedin.com/in/vedant-somwanshi).
+## More projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[Kineos](https://vedantsomwanshi2712-stack.github.io/kineos/)** ([code](https://github.com/vedantsomwanshi2712-stack/kineos)) | Site for a smart compression shirt that is still in R&D, with a 3D model and a sensor simulator | React, TypeScript, React Three Fiber |
+| **[The Drill](https://github.com/vedantsomwanshi2712-stack/exam-generator-claude)** | Turns your lecture notes into a timed exam, then marks your answers | React, Claude API |
+| **[Claude Builder Club, IIT Delhi](https://iitd.claudebuilders.club)** ([code](https://github.com/vedantsomwanshi2712-stack/cbc-iitd-website)) | The club's site, with projects built by members | HTML, CSS, JavaScript |
+
+I direct and test these projects, and most of the code is written with Claude Code.
+
+[LinkedIn](https://www.linkedin.com/in/vedant-somwanshi)
