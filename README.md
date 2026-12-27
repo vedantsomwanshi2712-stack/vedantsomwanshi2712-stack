@@ -1,6 +1,11 @@
-# Vedant Somwanshi
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="game/game-top-night.svg"><img src="game/game-top-day.svg" width="100%" align="top" alt="Vedant Somwanshi, electrical engineering, IIT Delhi"></picture><a href="https://github.com/vedantsomwanshi2712-stack/sarvam-hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="game/game-coach-night.svg"><img src="game/game-coach-day.svg" width="33.33%" align="top" alt="Interview practice coach"></picture></a><a href="https://github.com/vedantsomwanshi2712-stack/sda-market-3d"><picture><source media="(prefers-color-scheme: dark)" srcset="game/game-sda-night.svg"><img src="game/game-sda-day.svg" width="33.33%" align="top" alt="SDA World"></picture></a><a href="https://github.com/vedantsomwanshi2712-stack/kineos"><picture><source media="(prefers-color-scheme: dark)" srcset="game/game-kineos-night.svg"><img src="game/game-kineos-day.svg" width="33.33%" align="top" alt="Kineos"></picture></a><a href="https://www.kaggle.com/competitions/physical-engineerings-last-exam"><picture><source media="(prefers-color-scheme: dark)" srcset="game/game-agent-night.svg"><img src="game/game-agent-day.svg" width="33.33%" align="top" alt="Physical-Engineering's Last Exam agent"></picture></a><a href="https://github.com/vedantsomwanshi2712-stack/exam-generator-claude"><picture><source media="(prefers-color-scheme: dark)" srcset="game/game-drill-night.svg"><img src="game/game-drill-day.svg" width="33.33%" align="top" alt="The Drill"></picture></a><a href="https://github.com/vedantsomwanshi2712-stack/cbc-iitd-website"><picture><source media="(prefers-color-scheme: dark)" srcset="game/game-club-night.svg"><img src="game/game-club-day.svg" width="33.33%" align="top" alt="Claude Builder Club, IIT Delhi"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="game/game-end-night.svg"><img src="game/game-end-day.svg" width="100%" align="top" alt=""></picture></p>
 
 Electrical engineering at IIT Delhi. I build voice AI, agent tooling and 3D for the browser, and I run the Claude Builder Club on campus as a Claude Campus Ambassador.
+
+Every level is a project. Pick one to open it.
+
+<details>
+<summary>All six, in words</summary>
 
 ## Interview practice coach
 
@@ -54,6 +59,6 @@ SDA Market, the market across the road from IIT Delhi, as a 3D place you can wal
 | **[The Drill](https://github.com/vedantsomwanshi2712-stack/exam-generator-claude)** | Turns your lecture notes into a timed exam, then marks your answers | React, Claude API |
 | **[Claude Builder Club, IIT Delhi](https://iitd.claudebuilders.club)** ([code](https://github.com/vedantsomwanshi2712-stack/cbc-iitd-website)) | The club's site, with projects built by members | HTML, CSS, JavaScript |
 
-I direct and test these projects, and most of the code is written with Claude Code.
+</details>
 
-[LinkedIn](https://www.linkedin.com/in/vedant-somwanshi)
+I direct and test these projects, and most of the code is written with Claude Code. [LinkedIn](https://www.linkedin.com/in/vedant-somwanshi)
