@@ -15,6 +15,8 @@ flowchart LR
     D -->|gap| E["Sarvam 105B<br/>asks one<br/>follow-up"]
     E -->|Prism checks| G["Bulbul<br/>says it"]
     D -->|covered| G
+    G ~~~ H["#nbsp;"]
+    style H opacity:0
 ```
 
 - **Turn-taking:** silence only marks where one audio clip ends. The turn ends when the person says so, by button or by phrase.
